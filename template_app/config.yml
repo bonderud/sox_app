@@ -1,0 +1,49 @@
+# Configuration for the Streamlit Template
+
+# Development profile
+dev:
+  pages:
+    - home
+    - demo_chat
+    - api_explorer
+  
+  models:
+    - echo_model
+  
+  connectors:
+    - http_client
+  
+  logging:
+    level: INFO
+    format: "%(asctime)s - %(name)s - %(levelname)s - %(message)s"
+
+# Production profile  
+prod:
+  pages:
+    - home
+    - demo_chat
+    - api_explorer
+  
+  models:
+    - echo_model
+  
+  connectors:
+    - http_client
+  
+  logging:
+    level: WARNING
+    format: "%(asctime)s - %(name)s - %(levelname)s - %(message)s"
+
+# Testing profile
+test:
+  pages:
+    - home
+  
+  models:
+    - echo_model
+  
+  connectors: []
+  
+  logging:
+    level: DEBUG
+    format: "%(asctime)s - %(name)s - %(levelname)s - %(message)s"
